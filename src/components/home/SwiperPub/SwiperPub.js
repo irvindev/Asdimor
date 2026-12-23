@@ -40,7 +40,7 @@ const SwiperPub = ({data}) => {
         {data.map((item)=>(
             <SwiperSlide>
               {item.hsecPubLtxt !== '' ?
-                <Link to={item.hsec_pub_ltxt} className="inlineFlex homeSwiperPubItem">
+                <Link to={item.hsecPubLtxt} className="inlineFlex homeSwiperPubItem">
                     <img src={item.hsecPubLimg?.node?.sourceUrl} alt="" />
                 </Link>
               :
